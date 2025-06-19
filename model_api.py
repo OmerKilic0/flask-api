@@ -12,7 +12,7 @@ MODEL_PATH = r"C:/Users/omerf/OneDrive/Masaüstü/RetinAI/flask-api/8095_balance
 
 if not os.path.exists(MODEL_PATH):
     # public Google Drive dosya linki: https://drive.google.com/file/d/FILE_ID/view?usp=sharing
-    url = "https://drive.google.com/uc?id=FILE_ID"
+    url = "https://drive.google.com/file/d/1M10ZBp3W3oPQYUNOuNA1PX0hq5cJcY6r/view?usp=drive_link"
     gdown.download(url, MODEL_PATH, quiet=False)
 
 multiclass_model = tf.keras.models.load_model(MODEL_PATH)
