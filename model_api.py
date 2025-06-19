@@ -8,7 +8,8 @@ import gdown
 
 app = Flask(__name__)
 
-MODEL_PATH = r"C:/Users/omerf/OneDrive/Masaüstü/RetinAI/flask-api/8095_balanced.keras"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+MODEL_PATH = os.path.join(BASE_DIR, "8095_balanced.keras")
 
 if not os.path.exists(MODEL_PATH):
     # public Google Drive dosya linki: https://drive.google.com/file/d/FILE_ID/view?usp=sharing
