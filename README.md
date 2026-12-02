@@ -20,7 +20,7 @@ A small Flask API that classifies a retinal fundus image into one of five diabet
 
 ### Prerequisites
 
-- Python 3.10 (see `.python-version`)
+- Python 3.11 (see `.python-version`)
 
 ### Install and run
 
@@ -65,4 +65,4 @@ If no image is sent, the API returns `400` with `{"error": "No image uploaded"}`
 
 ## Tech stack
 
-Flask 3.1, TensorFlow 2.10, OpenCV, NumPy, gdown.
+Flask 3.1, TensorFlow 2.19 (Keras 3), OpenCV, NumPy, gdown.
