@@ -20,7 +20,7 @@ A small Flask API that classifies a retinal fundus image into one of five diabet
 
 ### Prerequisites
 
-- Python 3.10 (see `runtime.txt`)
+- Python 3.10 (see `.python-version`)
 
 ### Install and run
 
